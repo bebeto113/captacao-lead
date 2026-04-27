@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #e8e4dc;
+  --color-background: #e8e4dc;
+  --color-inverse-primary: #e8e4dc;
+  --color-tertiary-dim: #1a1510;
+  --color-on-secondary: #e8e4dc;
+  --color-surface-variant: #dcd8d0;
+  --color-secondary: #5c5248;
+  --color-primary-dim: #201a13;
+  --color-surface-container-high: #dcd8d0;
+  --color-on-tertiary: #f5f3f0;
+  --color-on-tertiary-fixed: #000000;
+  --color-on-background: #2c241b;
+  --color-on-tertiary-container: #1a1510;
+  --color-outline: #8c8276;
+  --color-primary-fixed-dim: #dcd8d0;
+  --color-on-secondary-fixed: #3d342b;
+  --color-primary-fixed: #e8e4dc;
+  --color-on-primary-fixed: #2c241b;
+  --color-secondary-fixed: #dcd8d0;
+  --color-primary: #2c241b;
+  --color-on-primary: #e8e4dc;
+  --color-secondary-dim: #4a4138;
+  --color-on-secondary-fixed-variant: #5c5248;
+  --color-tertiary-container: #3d342b;
+  --color-surface-bright: #e8e4dc;
+  --color-on-error-container: #752121;
+  --color-on-tertiary-fixed-variant: #2c241b;
+  --color-surface-dim: #dcd8d0;
+  --color-on-surface-variant: #5c5248;
+  --color-secondary-container: #dcd8d0;
+  --color-surface-container-highest: #dcd8d0;
+  --color-on-secondary-container: #4a4138;
+  --color-surface-tint: #2c241b;
+  --color-outline-variant: #a89f93;
+  --color-tertiary-fixed: #3d342b;
+  --color-surface-container-low: #f5f3f0;
+  --color-surface-container-lowest: #ffffff;
+  --color-error-dim: #4e0309;
+  --color-on-error: #fff7f6;
+  --color-error-container: #fe8983;
+  --color-error: #9f403d;
+  --color-on-primary-fixed-variant: #4a4138;
+  --color-tertiary-fixed-dim: #2c241b;
+  --color-primary-container: #e8e4dc;
+  --color-surface-container: #e8e4dc;
+  --color-on-primary-container: #2c241b;
+  --color-secondary-fixed-dim: #c8c3bb;
+  --color-tertiary: #2c241b;
+  --color-inverse-surface: #1a1510;
+  --color-inverse-on-surface: #a89f93;
+  --color-on-surface: #2c241b;
+
+  --font-family-sans: "Inter", sans-serif;
+  --font-family-headline: "Plus Jakarta Sans", sans-serif;
+  --font-family-serif: "Playfair Display", serif;
+  --font-family-label: "Inter", sans-serif;
+
+  --radius-none: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-full: 9999px;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 200, "GRAD" 0, "opsz" 24;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+
+h1,
+h2,
+h3 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.text-vertical {
+  writing-mode: vertical-rl;
+}
+
+.watermark {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+}
+
+.grid-bg {
+  background-image: linear-gradient(to right, rgba(56, 102, 65, 0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(56, 102, 65, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.technical-grid-light {
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.glow-orb {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(56, 102, 65, 0.08) 0%, transparent 70%);
+  border-radius: 50%;
+  z-index: 1;
+  pointer-events: none;
+  transform: translateZ(0);
+}
+
+.portfolio-avant-garde {
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-blur-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.4;
+  z-index: 0;
+  pointer-events: none;
+  transform: translateZ(0);
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+.animate-float {
+  animation: float 15s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 20s ease-in-out infinite reverse;
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+  color: transparent;
+}
+
+.text-outline-dark {
+  -webkit-text-stroke: 1px rgba(0, 0, 0, 0.08);
+  color: transparent;
+}
+
+.blueprint-grid {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+
+.topo-lines {
+  background-image: url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 100C150 150 250 50 400 100S550 250 600 200M0 200C150 250 250 150 400 200S550 350 600 300M0 300C150 350 250 250 400 300S550 450 600 400M0 400C150 450 250 350 400 400S550 550 600 500' stroke='white' fill='none' opacity='0.05'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
